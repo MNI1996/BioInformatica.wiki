@@ -56,6 +56,6 @@
 #### + La visualización de las estructuras terciaria y cuaternaria, por default es *Ribbon*. Para cambiarla, se debe seleccionar de la pestaña *STYLE, protein, sphere*, por ejemplo. 
 #### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS, se selecciona *"View Sequences & Annotation"*, luego la solapa *"Details"* y no es necesario que esté tildada ninguna opción.
 ![](https://i.ibb.co/XzF4GsF/Home2.jpg)
-
-
-
+#
+#### Debajo de esta pantalla se muestran, a la izquierda, los alineamientos, obtenidos utilizando CLUSTAL, de las secuencias homólogas, respetando la cantidad de muestras seteadas en la pantalla inicial.
+#### A la derecha se puede ver la representación gráfica de la conservación de la estructura, dividida en partes para mejorar su visualización. 
