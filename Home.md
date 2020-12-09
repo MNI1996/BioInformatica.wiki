@@ -57,5 +57,5 @@
 #### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS, se selecciona *"View Sequences & Annotation"*, luego la solapa *"Details"* y no es necesario que esté tildada ninguna opción.
 ![](https://i.ibb.co/XzF4GsF/Home2.jpg)
 #
-#### Debajo de esta pantalla se muestran, a la izquierda, los alineamientos, obtenidos utilizando CLUSTAL, de las secuencias homólogas, respetando la cantidad de muestras seteadas en la pantalla inicial.
-#### A la derecha se puede ver la representación gráfica de la conservación de la estructura, dividida en partes para mejorar su visualización. 
+#### Debajo de esta pantalla se muestran, a la izquierda, los alineamientos, obtenidos utilizando CLUSTAL, de regiones conservadas de las secuencias homólogas a la ingresada, respetando la cantidad de muestras seteadas en la pantalla inicial.
+#### A la derecha se puede ver la representación gráfica de las regiones conservadas, dividida en partes para mejorar su visualización. 
