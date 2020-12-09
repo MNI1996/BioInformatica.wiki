@@ -54,7 +54,7 @@
 		-) Ingrese % de identidad mínimo deseado que por default está seteado 39.9
 #### + Luego de mostrar la estructura primaria de la proteína ingresada, se presenta un visualizador con la representación de la estructura terciaria.
 #### + La visualización de las estructuras terciaria y cuaternaria, por default es *Ribbon*. Para cambiarla, se debe seleccionar de la pestaña *STYLE, protein, sphere*, por ejemplo. 
-#### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS,View Sequences & Annotation*, luego seleccionar la solapa *Details* y no se debe tildar ninguna opción.
+#### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS, se selecciona *"View Sequences & Annotation"*, luego la solapa *"Details"* y no es necesario que esté tildada ninguna opción.
 ![](https://i.ibb.co/XzF4GsF/Home2.jpg)
 
 
