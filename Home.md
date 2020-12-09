@@ -1,8 +1,8 @@
 # ***A N A L I Z E R***
 
-##### Analize es un visualizador de proteínas con sus estructuras y conservación, tomando como parámetro de ordenamiento de conservación, el porcentaje de identidad. Con sólo ingresar el código PDB de la proteína, la dirección local dónde se instaló CLUSTAL y setear algunos parámetros, permite visualizar las estructuras primaria, secunaria, terciaria y cuaternaria (si la tiene) de la proteína ingresada, además de las cadenas homólogas alineadas.
+##### Analizer es un visualizador de proteínas con sus estructuras y conservación, tomando como parámetro de ordenamiento de conservación, el porcentaje de identidad. Con sólo ingresar el código PDB de la proteína, la dirección local dónde se instaló CLUSTAL y setear algunos parámetros, permite visualizar las estructuras primaria, secundaria, terciaria y cuaternaria (si la tiene) de la proteína ingresada, además de las cadenas homólogas alineadas.
 
-##### Por medio de un visalizador es que se puede observar las estructuras terciarias y cuaternarias de diferentes maneras
+##### Por medio de un visualizador es que se puede observar las estructuras terciarias y cuaternarias de diferentes maneras
 
 ##### La aplicación fue programada para ser usada en Windows 10
 ### PRECONDICIONES
@@ -20,6 +20,8 @@
 #### - Instalar logomaker (*https://academic.oup.com/bioinformatics/article/36/7/2272/5671693*)
 #### - Instalar flask (*https://flask.palletsprojects.com/en/1.1.x/installation/*)
 #### - Instalar flaskCors (*https://pypi.org/project/Flask-Cors/*)
+#### - Instalar flaskRestful (*https://flask-restful.readthedocs.io/en/latest/installation.html*)
+##
 ##
 ##
 ### FRONTEND
@@ -38,22 +40,22 @@
 	 * Debugger is active!
 	 * Debugger PIN: 267-229-492
 	 * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
-#### + Para correr el **frontend**: desde la carpeta TPFinal, *escribir frontend\npm run dev*. Luego de compliar, le notifica lo siguiente:*i ｢wdm｣: Compiled successfully*.
+#### + Para correr el **frontend**: desde la carpeta TPFinal, *escribir frontend\npm run dev*. Luego de compilar, le notifica lo siguiente:*i ｢wdm｣: Compiled successfully*.
 #### + Para ingresar al HOME, se debe abrir una pestaña nueva del navegador y escribir *"http://localhost:8080"*.
 #### + En el HOME se encuentra una pantalla 
 ![](https://i.ibb.co/16SMk1k/Home.jpg)
-#### donde ingresan los datos:
+#### donde se ingresan los datos:
 		-) ingresar el código PDB de la proteína, 
 		-) la ruta dónde se instaló CLUSTAL (hay un ejemplo en la parte inferior del cuadro de diálogo). 
 		-) definir el word size entre 3 (viene por default), 6 y 12 
 		-) definir el número de muestras entre 5 (viene por default), 10 y 15
 		-) ingresar el e-value (por default está seteado 0.001)
 		-) ingresar la penalidad de gaps (por default está seteado 11)
-		-) Ingrese % de identidad minimo deseado que por default está seteado 39.9
+		-) Ingrese % de identidad mínimo deseado que por default está seteado 39.9
 #### + Luego de mostrar la estructura primaria de la proteína ingresada, se presenta un visualizador con la representación de la estructura terciaria.
 #### + La visualización de las estructuras terciaria y cuaternaria, por default es *Ribbon*. Para cambiarla, se debe seleccionar de la pestaña *STYLE, protein, sphere*, por ejemplo. 
-#### + Para visualizar estructura secundaria conseervada se debe seleccioanr la pestaña, *ANALYSIS,View Sequences & Annotation*, luego seleccionar la solapa *Details* y no se debe tildar ninguna opción.
-#### + Para visualizar la conservación de las estrucutras secundarias con sus homólogas, se debe tildar *Conserved Domains* y agregar las otras proteínas homólogas 
+#### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS,View Sequences & Annotation*, luego seleccionar la solapa *Details* y no se debe tildar ninguna opción.
+![](https://i.ibb.co/XzF4GsF/Home2.jpg)
 
 
 
