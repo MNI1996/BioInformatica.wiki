@@ -1,6 +1,6 @@
 # ***A N A L I Z E R***
 
-##### Analizer es un visualizador de proteínas con sus estructuras y conservación, tomando como parámetro de ordenamiento de conservación, el porcentaje de identidad. Con sólo ingresar el código PDB de la proteína, la dirección local dónde se instaló CLUSTAL y setear algunos parámetros, permite visualizar las estructuras primaria, secundaria y terciaria de la proteína ingresada, además de las cadenas homólogas alineadas.
+##### Analizer es un visualizador de proteínas con sus estructuras y conservación, tomando como parámetro de ordenamiento de conservación, el porcentaje de identidad. Con sólo ingresar el código PDB de la proteína, la dirección local dónde se instaló CLUSTAL y setear algunos parámetros, permite visualizar las estructuras primaria, secundaria, terciaria y cuaternaria de la proteína ingresada, además de las cadenas homólogas alineadas. Analizer no soporta proteínas con más de una cadena.
 
 ##### Por medio de un visualizador es que se puede observar las estructuras terciarias y cuaternarias de diferentes maneras
 
