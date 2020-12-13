@@ -21,7 +21,7 @@
 #### - Instalar flask (*https://flask.palletsprojects.com/en/1.1.x/installation/*)
 #### - Instalar flaskCors (*https://pypi.org/project/Flask-Cors/*)
 #### - Instalar flaskRestful (*https://flask-restful.readthedocs.io/en/latest/installation.html*)
-#### - instalar dssp (*https://ssbio.readthedocs.io/en/latest/instructions/dssp.html*).  ponerlo en la carpeta backend/dssp
+#### - instalar dssp (*https://ssbio.readthedocs.io/en/latest/instructions/dssp.html*)
 ##
 ##
 ##
