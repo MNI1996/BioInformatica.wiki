@@ -53,10 +53,16 @@
 		-) ingresar el e-value (por default está seteado 0.001)
 		-) ingresar la penalidad de gaps (por default está seteado 11)
 		-) Ingrese % de identidad mínimo deseado que por default está seteado 39.9
-#### + Luego de mostrar la estructura primaria de la proteína ingresada, se presenta un visualizador con la representación de la estructura terciaria.
+
+#### Al presionar *BUSCAR*, luego de que se carguen los datos, se muestra la siguiente pantalla
+![](https://i.pinimg.com/564x/72/c6/e9/72c6e9db918a0fd2aa26049661d112f8.jpg)
+#### Al presionar el botón de "*Mostrar Estructura*", por ejemplo, se presenta un visualizador con la representación de la estructura terciaria.
 #### + La visualización de las estructuras terciaria y cuaternaria, por default es *Ribbon*. Para cambiarla, se debe seleccionar de la pestaña *STYLE, protein, sphere*, por ejemplo. 
 #### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS, se selecciona *"View Sequences & Annotation"*, luego la solapa *"Details"* y no es necesario que esté tildada ninguna opción.
 ![](https://i.ibb.co/XzF4GsF/Home2.jpg)
 #
-#### Debajo de esta pantalla se muestran, a la izquierda, los alineamientos, obtenidos utilizando CLUSTAL, de regiones conservadas de las secuencias homólogas a la ingresada, respetando la cantidad de muestras seteadas en la pantalla inicial.
+#### Al presionar el botón de "*Mostrar Alineamientos*", se muestran, a la izquierda, los alineamientos, obtenidos utilizando CLUSTAL, de regiones conservadas, de la estructura primaria, de las secuencias homólogas a la ingresada, respetando la cantidad de muestras seteadas en la pantalla inicial.
 #### A la derecha se puede ver la representación gráfica de las regiones conservadas, dividida en partes para mejorar su visualización. 
+#
+#### Al presionar el botón de "*Mostrar DSSP*", se muestran, a la izquierda, los alineamientos, obtenidos utilizando DSSP, de regiones conservadas, de la estructura secundaria, de las secuencias homólogas a la ingresada, respetando, también, la cantidad de muestras seteadas en la pantalla inicial.
+#### A la derecha se puede ver la representación gráfica de dichas conservaciones, dividida en partes para mejorar su visualización. 
