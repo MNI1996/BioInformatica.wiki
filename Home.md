@@ -44,7 +44,7 @@
 #### + Para correr el **frontend**: desde la carpeta TPFinal, *escribir frontend\npm run dev*. Luego de compilar, le notifica lo siguiente:*i ｢wdm｣: Compiled successfully*.
 #### + Para ingresar al HOME, se debe abrir una pestaña nueva del navegador y escribir *"http://localhost:8080"*.
 #### + En el HOME se encuentra una pantalla 
-![](https://i.ibb.co/16SMk1k/Home.jpg)
+![Home](https://i.ibb.co/qWmNGLh/Captura-de-pantalla-2020-12-16-094204.png)
 #### donde se ingresan los datos:
 		-) ingresar el código PDB de la proteína, 
 		-) la ruta dónde se instaló CLUSTAL (hay un ejemplo en la parte inferior del cuadro de diálogo). 
@@ -55,11 +55,11 @@
 		-) Ingrese % de identidad mínimo deseado que por default está seteado 39.9
 
 #### Al presionar *BUSCAR*, luego de que se carguen los datos, se muestra la siguiente pantalla
-![](https://i.pinimg.com/564x/72/c6/e9/72c6e9db918a0fd2aa26049661d112f8.jpg)
+![Resultados-inicial](https://i.ibb.co/d04N3VB/resultados-inicial.png)
 #### Al presionar el botón de "*Mostrar Estructura*", por ejemplo, se presenta un visualizador con la representación de la estructura terciaria.
 #### + La visualización de las estructuras terciaria y cuaternaria, por default es *Ribbon*. Para cambiarla, se debe seleccionar de la pestaña *STYLE, protein, sphere*, por ejemplo. 
 #### + Para visualizar estructura secundaria conservada se debe seleccionar la pestaña, *ANALYSIS, se selecciona *"View Sequences & Annotation"*, luego la solapa *"Details"* y no es necesario que esté tildada ninguna opción.
-![](https://i.ibb.co/XzF4GsF/Home2.jpg)
+![Estructura-terciaria](https://i.ibb.co/XzF4GsF/Home2.jpg)
 #
 #### Al presionar el botón de *"Mostrar Alineamientos"*, se muestran, a la izquierda, los alineamientos, obtenidos utilizando CLUSTAL, de regiones conservadas, de la estructura primaria, de las secuencias homólogas a la ingresada, respetando la cantidad de muestras seteadas en la pantalla inicial.
 #### A la derecha se puede ver la representación gráfica de las regiones conservadas, dividida en partes para mejorar su visualización. 
